@@ -441,6 +441,16 @@ footer p {
     font-size: 0.95rem;
 }
 
+footer .footer-credit {
+    flex-basis: 100%;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+.footer-credit a {
+    color: inherit;
+}
+
 .footer-links {
     display: flex;
     flex-wrap: wrap;
